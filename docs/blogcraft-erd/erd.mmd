@@ -1,0 +1,31 @@
+erDiagram
+    USER ||--o{ POST : places
+    POST ||--|{ POST_TAG : contains
+    TAG ||--o{ POST_TAG : includes
+
+    USER {
+        string id
+        string name
+        string email
+        string password
+    }
+
+    POST {
+        string id
+        string user_id
+        string title
+        string content
+        string status
+        string created_at
+        string updated_at
+    }
+
+    TAG {
+        string id
+        string name
+    }
+
+    POST_TAG {
+        string post_id
+        string tag_id
+    }
